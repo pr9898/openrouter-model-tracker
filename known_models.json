@@ -2043,6 +2043,7 @@
         "id": "z-ai/glm-5.2",
         "canonical_slug": "z-ai/glm-5.2-20260616",
         "hugging_face_id": "zai-org/GLM-5.2",
+        "is_open_weight": true,
         "name": "Z.ai: GLM 5.2",
         "created": 1781631930,
         "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
@@ -2121,7 +2122,7 @@
             {
               "arena": "agents",
               "category": "androidnative",
-              "elo": 1170,
+              "elo": 1154,
               "win_rate": 52.8,
               "rank": 24
             },
@@ -2137,7 +2138,7 @@
               "category": "fullstack",
               "elo": 1287,
               "win_rate": 60,
-              "rank": 17
+              "rank": 18
             },
             {
               "arena": "agents",
@@ -2149,58 +2150,58 @@
             {
               "arena": "agents",
               "category": "htmlslides",
-              "elo": 1075,
-              "win_rate": 49.6,
+              "elo": 1076,
+              "win_rate": 49.5,
               "rank": 15
             },
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1150,
+              "elo": 1153,
               "win_rate": 47.5,
-              "rank": 34
+              "rank": 33
             },
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1246,
-              "win_rate": 58.6,
-              "rank": 12
+              "elo": 1244,
+              "win_rate": 58.3,
+              "rank": 13
             },
             {
               "arena": "agents",
               "category": "python-pptxslides",
               "elo": 1157,
-              "win_rate": 48.4,
+              "win_rate": 48.3,
               "rank": 18
             },
             {
               "arena": "agents",
               "category": "spreadsheet",
-              "elo": 1071,
+              "elo": 1086,
               "win_rate": 47.5,
               "rank": 22
             },
             {
               "arena": "agents",
               "category": "webapps",
-              "elo": 1189,
+              "elo": 1188,
               "win_rate": 55.6,
               "rank": 22
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1251,
+              "elo": 1249,
               "win_rate": 52.7,
-              "rank": 28
+              "rank": 29
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1177,
+              "elo": 1175,
               "win_rate": 46.9,
-              "rank": 33
+              "rank": 35
             },
             {
               "arena": "models",
@@ -2212,28 +2213,28 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1277,
+              "elo": 1276,
               "win_rate": 51.6,
-              "rank": 24
+              "rank": 23
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1237,
-              "win_rate": 48.9,
+              "elo": 1234,
+              "win_rate": 48.8,
               "rank": 37
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1246,
+              "elo": 1245,
               "win_rate": 47.1,
               "rank": 33
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1277,
+              "elo": 1276,
               "win_rate": 54.9,
               "rank": 29
             },
@@ -2242,7 +2243,7 @@
               "category": "website",
               "elo": 1324,
               "win_rate": 49.7,
-              "rank": 27
+              "rank": 28
             }
           ],
           "artificial_analysis": {
@@ -3031,6 +3032,7 @@
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
         "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+        "is_open_weight": true,
         "name": "NVIDIA: Nemotron 3 Ultra (free)",
         "created": 1780551208,
         "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
@@ -3092,57 +3094,57 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1097,
-              "win_rate": 34.2,
+              "elo": 1085,
+              "win_rate": 32.9,
               "rank": 44
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1084,
-              "win_rate": 36.9,
+              "elo": 1083,
+              "win_rate": 36.8,
               "rank": 97
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1098,
+              "elo": 1096,
               "win_rate": 39.2,
-              "rank": 64
+              "rank": 65
             },
             {
               "arena": "models",
               "category": "codecategories",
-              "elo": 1182,
+              "elo": 1183,
               "win_rate": 35,
               "rank": 100
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1136,
+              "elo": 1135,
               "win_rate": 37.4,
-              "rank": 94
+              "rank": 95
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1101,
-              "win_rate": 34.5,
+              "elo": 1098,
+              "win_rate": 34.4,
               "rank": 93
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1112,
-              "win_rate": 31.8,
-              "rank": 80
+              "elo": 1111,
+              "win_rate": 31.9,
+              "rank": 81
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1122,
-              "win_rate": 35.3,
+              "elo": 1121,
+              "win_rate": 35.4,
               "rank": 97
             },
             {
@@ -3191,6 +3193,7 @@
         "id": "nvidia/nemotron-3-ultra-550b-a55b",
         "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
         "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+        "is_open_weight": true,
         "name": "NVIDIA: Nemotron 3 Ultra",
         "created": 1780551208,
         "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
@@ -3262,57 +3265,57 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1097,
-              "win_rate": 34.2,
+              "elo": 1085,
+              "win_rate": 32.9,
               "rank": 44
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1084,
-              "win_rate": 36.9,
+              "elo": 1083,
+              "win_rate": 36.8,
               "rank": 97
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1098,
+              "elo": 1096,
               "win_rate": 39.2,
-              "rank": 64
+              "rank": 65
             },
             {
               "arena": "models",
               "category": "codecategories",
-              "elo": 1182,
+              "elo": 1183,
               "win_rate": 35,
               "rank": 100
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1136,
+              "elo": 1135,
               "win_rate": 37.4,
-              "rank": 94
+              "rank": 95
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1101,
-              "win_rate": 34.5,
+              "elo": 1098,
+              "win_rate": 34.4,
               "rank": 93
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1112,
-              "win_rate": 31.8,
-              "rank": 80
+              "elo": 1111,
+              "win_rate": 31.9,
+              "rank": 81
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1122,
-              "win_rate": 35.3,
+              "elo": 1121,
+              "win_rate": 35.4,
               "rank": 97
             },
             {
@@ -3504,6 +3507,7 @@
         "id": "minimax/minimax-m3",
         "canonical_slug": "minimax/minimax-m3-20260531",
         "hugging_face_id": "MiniMaxAI/Minimax-M3",
+        "is_open_weight": true,
         "name": "MiniMax: MiniMax M3",
         "created": 1780245374,
         "description": "MiniMax-M3 is a multimodal foundation model from MiniMax. It supports text, image, and video inputs with text output, a 1M-token context window, and is suited for long-horizon agentic work, coding,...",
@@ -3582,126 +3586,126 @@
             {
               "arena": "agents",
               "category": "androidnative",
-              "elo": 1154,
+              "elo": 1140,
               "win_rate": 45,
               "rank": 27
             },
             {
               "arena": "agents",
               "category": "blender3d",
-              "elo": 1086,
-              "win_rate": 45,
+              "elo": 1089,
+              "win_rate": 44.9,
               "rank": 14
             },
             {
               "arena": "agents",
               "category": "codetovideo",
               "elo": 1199,
-              "win_rate": 55.1,
+              "win_rate": 54.9,
               "rank": 12
             },
             {
               "arena": "agents",
               "category": "fullstack",
               "elo": 1248,
-              "win_rate": 47.5,
-              "rank": 23
+              "win_rate": 47.4,
+              "rank": 24
             },
             {
               "arena": "agents",
               "category": "htmlslides",
-              "elo": 1087,
-              "win_rate": 47.9,
+              "elo": 1089,
+              "win_rate": 47.8,
               "rank": 13
             },
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1170,
+              "elo": 1172,
               "win_rate": 47.1,
               "rank": 30
             },
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1263,
-              "win_rate": 59.8,
-              "rank": 6
+              "elo": 1261,
+              "win_rate": 59.4,
+              "rank": 7
             },
             {
               "arena": "agents",
               "category": "python-pptxslides",
               "elo": 1165,
-              "win_rate": 47.3,
+              "win_rate": 47.4,
               "rank": 17
             },
             {
               "arena": "agents",
               "category": "spreadsheet",
-              "elo": 1185,
-              "win_rate": 39.5,
+              "elo": 1191,
+              "win_rate": 39.3,
               "rank": 17
             },
             {
               "arena": "agents",
               "category": "webapps",
-              "elo": 1179,
-              "win_rate": 48,
+              "elo": 1178,
+              "win_rate": 47.9,
               "rank": 25
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1170,
+              "elo": 1169,
               "win_rate": 49.2,
               "rank": 59
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1136,
+              "elo": 1135,
               "win_rate": 45.5,
-              "rank": 47
+              "rank": 48
             },
             {
               "arena": "models",
               "category": "codecategories",
               "elo": 1288,
-              "win_rate": 50.2,
+              "win_rate": 50.1,
               "rank": 50
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1223,
-              "win_rate": 50.5,
-              "rank": 52
+              "elo": 1222,
+              "win_rate": 50.4,
+              "rank": 53
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1179,
-              "win_rate": 44.6,
+              "elo": 1175,
+              "win_rate": 44.4,
               "rank": 62
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1198,
+              "elo": 1197,
               "win_rate": 43.5,
               "rank": 52
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1227,
+              "elo": 1226,
               "win_rate": 49.9,
-              "rank": 50
+              "rank": 51
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1296,
+              "elo": 1297,
               "win_rate": 51.4,
               "rank": 48
             }
@@ -5564,6 +5568,7 @@
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "canonical_slug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
         "hugging_face_id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+        "is_open_weight": true,
         "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
         "created": 1777393095,
         "description": "NVIDIA Nemotron™ 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and...",
@@ -6045,10 +6050,11 @@
         "id": "~moonshotai/kimi-latest",
         "canonical_slug": "~moonshotai/kimi-latest",
         "alias_target": {
-          "name": "MoonshotAI: Kimi K3",
-          "slug": "moonshotai/kimi-k3"
+          "slug": "moonshotai/kimi-k3",
+          "name": "MoonshotAI: Kimi K3"
         },
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "MoonshotAI: Kimi Latest",
         "created": 1777318428,
         "description": "This model always redirects to the latest model in the Kimi family.",
@@ -6546,6 +6552,7 @@
         "id": "qwen/qwen3.6-35b-a3b",
         "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
         "hugging_face_id": "Qwen/Qwen3.6-35B-A3B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3.6 35B A3B",
         "created": 1777260255,
         "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
@@ -6726,6 +6733,7 @@
         "id": "qwen/qwen3.6-27b",
         "canonical_slug": "qwen/qwen3.6-27b-20260422",
         "hugging_face_id": "Qwen/Qwen3.6-27B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3.6 27B",
         "created": 1777255064,
         "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
@@ -7151,6 +7159,7 @@
         "id": "deepseek/deepseek-v4-pro",
         "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
         "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "created": 1777000679,
         "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
@@ -7220,7 +7229,7 @@
               "category": "fullstack",
               "elo": 948,
               "win_rate": 22.1,
-              "rank": 49
+              "rank": 50
             },
             {
               "arena": "agents",
@@ -7239,16 +7248,16 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1216,
+              "elo": 1215,
               "win_rate": 56.8,
               "rank": 41
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1127,
+              "elo": 1126,
               "win_rate": 46,
-              "rank": 52
+              "rank": 53
             },
             {
               "arena": "models",
@@ -7260,28 +7269,28 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1197,
+              "elo": 1196,
               "win_rate": 48.9,
-              "rank": 68
+              "rank": 69
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1203,
+              "elo": 1199,
               "win_rate": 53,
               "rank": 51
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1180,
+              "elo": 1179,
               "win_rate": 45.5,
-              "rank": 61
+              "rank": 62
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1204,
+              "elo": 1203,
               "win_rate": 50.6,
               "rank": 63
             },
@@ -7329,6 +7338,7 @@
         "id": "deepseek/deepseek-v4-flash",
         "canonical_slug": "deepseek/deepseek-v4-flash-20260423",
         "hugging_face_id": "deepseek-ai/DeepSeek-V4-Flash",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "created": 1777000666,
         "description": "DeepSeek V4 Flash is an efficiency-optimized Mixture-of-Experts model from DeepSeek with 284B total parameters and 13B activated parameters, supporting a 1M-token context window. It is designed for fast inference and...",
@@ -7393,16 +7403,16 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1152,
+              "elo": 1150,
               "win_rate": 49.4,
               "rank": 67
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1097,
+              "elo": 1095,
               "win_rate": 43.1,
-              "rank": 65
+              "rank": 66
             },
             {
               "arena": "models",
@@ -7414,35 +7424,35 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1121,
+              "elo": 1120,
               "win_rate": 40.6,
-              "rank": 102
+              "rank": 103
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1167,
+              "elo": 1164,
               "win_rate": 50.2,
               "rank": 66
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1197,
+              "elo": 1196,
               "win_rate": 48.4,
               "rank": 53
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1147,
+              "elo": 1146,
               "win_rate": 44.6,
               "rank": 85
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1247,
+              "elo": 1248,
               "win_rate": 49.1,
               "rank": 68
             }
@@ -8142,6 +8152,7 @@
         "id": "openrouter/pareto-code",
         "canonical_slug": "openrouter/pareto-code",
         "hugging_face_id": "",
+        "is_open_weight": false,
         "name": "Pareto Code Router",
         "created": 1776747900,
         "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Set min_coding_score between 0 and 1 on the [pareto-router plugin](https://openrouter.ai/docs/guides/routing/routers/pareto-router#the-min_coding_score-parameter) to control how...",
@@ -8218,6 +8229,7 @@
         "id": "moonshotai/kimi-k2.6",
         "canonical_slug": "moonshotai/kimi-k2.6-20260420",
         "hugging_face_id": "moonshotai/Kimi-K2.6",
+        "is_open_weight": true,
         "name": "MoonshotAI: Kimi K2.6",
         "created": 1776699402,
         "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and...",
@@ -8324,7 +8336,7 @@
             {
               "arena": "agents",
               "category": "androidnative",
-              "elo": 1151,
+              "elo": 1135,
               "win_rate": 49.2,
               "rank": 29
             },
@@ -8333,28 +8345,28 @@
               "category": "fullstack",
               "elo": 1202,
               "win_rate": 49.4,
-              "rank": 31
+              "rank": 32
             },
             {
               "arena": "agents",
               "category": "godotgamedev",
-              "elo": 1093,
+              "elo": 1096,
               "win_rate": 46.8,
               "rank": 28
             },
             {
               "arena": "agents",
               "category": "htmlslides",
-              "elo": 1085,
+              "elo": 1086,
               "win_rate": 52.3,
               "rank": 14
             },
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1144,
+              "elo": 1146,
               "win_rate": 47.6,
-              "rank": 36
+              "rank": 35
             },
             {
               "arena": "agents",
@@ -8375,7 +8387,7 @@
               "category": "spreadsheet",
               "elo": 1276,
               "win_rate": 54.8,
-              "rank": 8
+              "rank": 9
             },
             {
               "arena": "agents",
@@ -8387,16 +8399,16 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1232,
+              "elo": 1230,
               "win_rate": 57.7,
               "rank": 34
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1145,
+              "elo": 1143,
               "win_rate": 46.9,
-              "rank": 45
+              "rank": 46
             },
             {
               "arena": "models",
@@ -8408,28 +8420,28 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1242,
+              "elo": 1241,
               "win_rate": 52,
               "rank": 43
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1220,
+              "elo": 1217,
               "win_rate": 54.8,
               "rank": 46
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1222,
+              "elo": 1221,
               "win_rate": 51.2,
               "rank": 44
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1250,
+              "elo": 1249,
               "win_rate": 55.8,
               "rank": 41
             },
@@ -8869,6 +8881,7 @@
         "id": "google/gemma-4-26b-a4b-it",
         "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
         "hugging_face_id": "google/gemma-4-26B-A4B-it",
+        "is_open_weight": true,
         "name": "Google: Gemma 4 26B A4B ",
         "created": 1775227989,
         "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
@@ -9041,6 +9054,7 @@
         "id": "google/gemma-4-31b-it",
         "canonical_slug": "google/gemma-4-31b-it-20260402",
         "hugging_face_id": "google/gemma-4-31B-it",
+        "is_open_weight": true,
         "name": "Google: Gemma 4 31B",
         "created": 1775148486,
         "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
@@ -10801,6 +10815,7 @@
         "id": "nvidia/nemotron-3-super-120b-a12b",
         "canonical_slug": "nvidia/nemotron-3-super-120b-a12b-20230311",
         "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+        "is_open_weight": true,
         "name": "NVIDIA: Nemotron 3 Super",
         "created": 1773245239,
         "description": "NVIDIA Nemotron 3 Super is a 120B-parameter open hybrid MoE model, activating just 12B parameters for maximum compute efficiency and accuracy in complex multi-agent applications. Built on a hybrid Mamba-Transformer...",
@@ -10991,6 +11006,7 @@
         "id": "qwen/qwen3.5-9b",
         "canonical_slug": "qwen/qwen3.5-9b-20260310",
         "hugging_face_id": "Qwen/Qwen3.5-9B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3.5-9B",
         "created": 1773152396,
         "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
@@ -11898,6 +11914,7 @@
         "id": "qwen/qwen3.5-35b-a3b",
         "canonical_slug": "qwen/qwen3.5-35b-a3b-20260224",
         "hugging_face_id": "Qwen/Qwen3.5-35B-A3B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3.5-35B-A3B",
         "created": 1772053822,
         "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
@@ -11979,7 +11996,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 39,
-            "multilingual_index": 0.86,
+            "multilingual_index": 86,
             "decision_index": null
           }
         },
@@ -11997,6 +12014,7 @@
         "id": "qwen/qwen3.5-27b",
         "canonical_slug": "qwen/qwen3.5-27b-20260224",
         "hugging_face_id": "Qwen/Qwen3.5-27B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3.5-27B",
         "created": 1772053810,
         "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
@@ -12077,7 +12095,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 39,
-            "multilingual_index": 0.87,
+            "multilingual_index": 87,
             "decision_index": null
           }
         },
@@ -13161,6 +13179,7 @@
         "id": "qwen/qwen3.5-397b-a17b",
         "canonical_slug": "qwen/qwen3.5-397b-a17b-20260216",
         "hugging_face_id": "Qwen/Qwen3.5-397B-A17B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3.5 397B A17B",
         "created": 1771223018,
         "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
@@ -13233,7 +13252,7 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1146,
+              "elo": 1144,
               "win_rate": 59.7,
               "rank": 69
             },
@@ -13247,14 +13266,14 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1166,
+              "elo": 1165,
               "win_rate": 52.9,
-              "rank": 78
+              "rank": 79
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1106,
+              "elo": 1103,
               "win_rate": 49.7,
               "rank": 90
             },
@@ -13268,7 +13287,7 @@
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1150,
+              "elo": 1149,
               "win_rate": 51.9,
               "rank": 83
             },
@@ -13277,7 +13296,7 @@
               "category": "website",
               "elo": 1230,
               "win_rate": 52.5,
-              "rank": 76
+              "rank": 77
             }
           ],
           "artificial_analysis": {
@@ -13292,7 +13311,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 39,
-            "multilingual_index": 0.9,
+            "multilingual_index": 90,
             "decision_index": null
           }
         },
@@ -13973,6 +13992,7 @@
         "id": "openrouter/free",
         "canonical_slug": "openrouter/free",
         "hugging_face_id": "",
+        "is_open_weight": false,
         "name": "Free Models Router",
         "created": 1769917427,
         "description": "The simplest way to get free inference. openrouter/free is a router that selects free models at random from the models available on OpenRouter. The router smartly filters for models that...",
@@ -15269,6 +15289,7 @@
         "id": "z-ai/glm-4.7",
         "canonical_slug": "z-ai/glm-4.7-20251222",
         "hugging_face_id": "zai-org/GLM-4.7",
+        "is_open_weight": true,
         "name": "Z.ai: GLM 4.7",
         "created": 1766378014,
         "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
@@ -15339,16 +15360,16 @@
             {
               "arena": "agents",
               "category": "androidnative",
-              "elo": 1099,
+              "elo": 1081,
               "win_rate": 55.9,
-              "rank": 35
+              "rank": 36
             },
             {
               "arena": "agents",
               "category": "fullstack",
               "elo": 1096,
               "win_rate": 45.1,
-              "rank": 40
+              "rank": 41
             },
             {
               "arena": "agents",
@@ -15360,21 +15381,21 @@
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1093,
+              "elo": 1095,
               "win_rate": 48.9,
               "rank": 44
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1156,
+              "elo": 1154,
               "win_rate": 54.6,
               "rank": 66
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1145,
+              "elo": 1144,
               "win_rate": 48.1,
               "rank": 43
             },
@@ -15388,30 +15409,30 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1189,
+              "elo": 1188,
               "win_rate": 51.1,
-              "rank": 70
+              "rank": 71
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1159,
+              "elo": 1156,
               "win_rate": 55.3,
               "rank": 69
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1184,
+              "elo": 1183,
               "win_rate": 54.2,
               "rank": 59
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1182,
+              "elo": 1181,
               "win_rate": 51.1,
-              "rank": 70
+              "rank": 71
             },
             {
               "arena": "models",
@@ -15433,7 +15454,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 44,
-            "multilingual_index": 0.8,
+            "multilingual_index": 80,
             "decision_index": null
           }
         },
@@ -16927,6 +16948,7 @@
         "id": "deepseek/deepseek-v3.2",
         "canonical_slug": "deepseek/deepseek-v3.2-20251201",
         "hugging_face_id": "deepseek-ai/DeepSeek-V3.2",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V3.2",
         "created": 1764594642,
         "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
@@ -16997,16 +17019,16 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1095,
+              "elo": 1093,
               "win_rate": 49.5,
-              "rank": 90
+              "rank": 91
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1087,
+              "elo": 1085,
               "win_rate": 43.7,
-              "rank": 67
+              "rank": 68
             },
             {
               "arena": "models",
@@ -17018,28 +17040,28 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1151,
+              "elo": 1150,
               "win_rate": 48.1,
-              "rank": 88
+              "rank": 89
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1097,
+              "elo": 1094,
               "win_rate": 45.9,
               "rank": 96
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1073,
+              "elo": 1072,
               "win_rate": 40.8,
-              "rank": 87
+              "rank": 88
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1131,
+              "elo": 1130,
               "win_rate": 46.7,
               "rank": 91
             },
@@ -17063,7 +17085,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": null,
-            "multilingual_index": 0.87,
+            "multilingual_index": 87,
             "decision_index": null
           }
         },
@@ -19527,6 +19549,7 @@
         "id": "qwen/qwen3-vl-30b-a3b-instruct",
         "canonical_slug": "qwen/qwen3-vl-30b-a3b-instruct",
         "hugging_face_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3 VL 30B A3B Instruct",
         "created": 1759794476,
         "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
@@ -19689,6 +19712,7 @@
         "id": "z-ai/glm-4.6",
         "canonical_slug": "z-ai/glm-4.6",
         "hugging_face_id": "zai-org/GLM-4.6",
+        "is_open_weight": true,
         "name": "Z.ai: GLM 4.6",
         "created": 1759235576,
         "description": "Compared with GLM-4.5, this generation brings several key improvements: Longer context window: The context window has been expanded from 128K to 200K tokens, enabling the model to handle more complex...",
@@ -19759,7 +19783,7 @@
             {
               "arena": "agents",
               "category": "androidnative",
-              "elo": 1073,
+              "elo": 1055,
               "win_rate": 52.8,
               "rank": 38
             },
@@ -19768,7 +19792,7 @@
               "category": "fullstack",
               "elo": 1075,
               "win_rate": 42.3,
-              "rank": 44
+              "rank": 45
             },
             {
               "arena": "agents",
@@ -19780,16 +19804,16 @@
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1084,
+              "elo": 1086,
               "win_rate": 47.2,
               "rank": 45
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1098,
+              "elo": 1096,
               "win_rate": 55.5,
-              "rank": 89
+              "rank": 90
             },
             {
               "arena": "models",
@@ -19801,28 +19825,28 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1155,
+              "elo": 1154,
               "win_rate": 52.6,
-              "rank": 84
+              "rank": 85
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1120,
+              "elo": 1117,
               "win_rate": 54.9,
               "rank": 85
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1150,
+              "elo": 1149,
               "win_rate": 52.1,
-              "rank": 68
+              "rank": 69
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1131,
+              "elo": 1130,
               "win_rate": 52.5,
               "rank": 92
             },
@@ -19846,7 +19870,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 44,
-            "multilingual_index": 0.86,
+            "multilingual_index": 86,
             "decision_index": null
           }
         },
@@ -20355,6 +20379,7 @@
         "id": "qwen/qwen3-vl-235b-a22b-instruct",
         "canonical_slug": "qwen/qwen3-vl-235b-a22b-instruct",
         "hugging_face_id": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3 VL 235B A22B Instruct",
         "created": 1758668687,
         "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets general vision-language use (VQA, document parsing, chart/table...",
@@ -21098,6 +21123,7 @@
         "id": "qwen/qwen3-next-80b-a3b-instruct",
         "canonical_slug": "qwen/qwen3-next-80b-a3b-instruct-2509",
         "hugging_face_id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3 Next 80B A3B Instruct",
         "created": 1757612213,
         "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
@@ -21692,6 +21718,7 @@
         "id": "deepseek/deepseek-chat-v3.1",
         "canonical_slug": "deepseek/deepseek-chat-v3.1",
         "hugging_face_id": "deepseek-ai/DeepSeek-V3.1",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V3.1",
         "created": 1755779628,
         "description": "DeepSeek-V3.1 is a large hybrid reasoning model (671B parameters, 37B active) that supports both thinking and non-thinking modes via prompt templates. It extends the DeepSeek-V3 base with a two-phase long-context...",
@@ -21755,7 +21782,7 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1040,
+              "elo": 1038,
               "win_rate": 48.3,
               "rank": 109
             },
@@ -21769,14 +21796,14 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1091,
+              "elo": 1090,
               "win_rate": 46.3,
-              "rank": 112
+              "rank": 113
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1053,
+              "elo": 1050,
               "win_rate": 47.3,
               "rank": 113
             },
@@ -21785,19 +21812,19 @@
               "category": "svg",
               "elo": 1007,
               "win_rate": 38.1,
-              "rank": 102
+              "rank": 103
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1068,
+              "elo": 1067,
               "win_rate": 47,
               "rank": 113
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1162,
+              "elo": 1163,
               "win_rate": 48,
               "rank": 109
             }
@@ -22666,6 +22693,7 @@
         "id": "openai/gpt-oss-120b",
         "canonical_slug": "openai/gpt-oss-120b",
         "hugging_face_id": "openai/gpt-oss-120b",
+        "is_open_weight": true,
         "name": "OpenAI: gpt-oss-120b",
         "created": 1754414231,
         "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
@@ -22734,7 +22762,7 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 841,
+              "elo": 840,
               "win_rate": 27.5,
               "rank": 135
             },
@@ -22748,23 +22776,23 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 984,
+              "elo": 983,
               "win_rate": 44,
-              "rank": 130
+              "rank": 131
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 960,
+              "elo": 957,
               "win_rate": 40.5,
               "rank": 132
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 912,
+              "elo": 911,
               "win_rate": 36,
-              "rank": 137
+              "rank": 138
             },
             {
               "arena": "models",
@@ -22786,7 +22814,7 @@
             "economics_index": 9,
             "cyber_index": null,
             "openness_index": 39,
-            "multilingual_index": 0.83,
+            "multilingual_index": 83,
             "decision_index": null
           }
         },
@@ -22910,6 +22938,7 @@
         "id": "openai/gpt-oss-20b",
         "canonical_slug": "openai/gpt-oss-20b",
         "hugging_face_id": "openai/gpt-oss-20b",
+        "is_open_weight": true,
         "name": "OpenAI: gpt-oss-20b",
         "created": 1754414229,
         "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
@@ -22980,12 +23009,12 @@
               "category": "dataviz",
               "elo": 933,
               "win_rate": 39.7,
-              "rank": 135
+              "rank": 136
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 892,
+              "elo": 893,
               "win_rate": 27.9,
               "rank": 151
             }
@@ -23002,7 +23031,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 39,
-            "multilingual_index": 0.75,
+            "multilingual_index": 75,
             "decision_index": null
           }
         },
@@ -23882,6 +23911,7 @@
         "id": "qwen/qwen3-coder",
         "canonical_slug": "qwen/qwen3-coder-480b-a35b-07-25",
         "hugging_face_id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3 Coder 480B A35B",
         "created": 1753230546,
         "description": "Qwen3-Coder-480B-A35B-Instruct is a Mixture-of-Experts (MoE) code generation model developed by the Qwen team. It is optimized for agentic coding tasks such as function calling, tool use, and long-context reasoning over...",
@@ -23952,26 +23982,26 @@
               "category": "dataviz",
               "elo": 1084,
               "win_rate": 54.9,
-              "rank": 116
+              "rank": 117
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1070,
+              "elo": 1067,
               "win_rate": 59.3,
-              "rank": 104
+              "rank": 105
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1092,
+              "elo": 1091,
               "win_rate": 61,
               "rank": 103
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1198,
+              "elo": 1199,
               "win_rate": 61.7,
               "rank": 98
             }
@@ -24147,6 +24177,7 @@
         "id": "qwen/qwen3-235b-a22b-2507",
         "canonical_slug": "qwen/qwen3-235b-a22b-07-25",
         "hugging_face_id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3 235B A22B Instruct 2507",
         "created": 1753119555,
         "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
@@ -24207,7 +24238,7 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 943,
+              "elo": 942,
               "win_rate": 39.9,
               "rank": 126
             },
@@ -24221,21 +24252,21 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1064,
+              "elo": 1063,
               "win_rate": 49,
-              "rank": 119
+              "rank": 120
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 902,
+              "elo": 899,
               "win_rate": 33.1,
               "rank": 142
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 947,
+              "elo": 946,
               "win_rate": 38.3,
               "rank": 131
             },
@@ -24717,6 +24748,7 @@
         "id": "mistralai/mistral-small-3.2-24b-instruct",
         "canonical_slug": "mistralai/mistral-small-3.2-24b-instruct-2506",
         "hugging_face_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+        "is_open_weight": true,
         "name": "Mistral: Mistral Small 3.2 24B",
         "created": 1750443016,
         "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on...",
@@ -24789,26 +24821,26 @@
               "category": "dataviz",
               "elo": 929,
               "win_rate": 43.3,
-              "rank": 136
+              "rank": 137
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 853,
+              "elo": 851,
               "win_rate": 39.4,
               "rank": 146
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 889,
+              "elo": 888,
               "win_rate": 40.5,
               "rank": 141
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 935,
+              "elo": 936,
               "win_rate": 38.3,
               "rank": 148
             }
@@ -25322,6 +25354,7 @@
         "id": "deepseek/deepseek-r1-0528",
         "canonical_slug": "deepseek/deepseek-r1-0528",
         "hugging_face_id": "deepseek-ai/DeepSeek-R1-0528",
+        "is_open_weight": true,
         "name": "DeepSeek: R1 0528",
         "created": 1748455170,
         "description": "May 28th update to the [original DeepSeek R1](/deepseek/deepseek-r1) Performance on par with [OpenAI o1](/openai/o1), but open-sourced and with fully open reasoning tokens. It's 671B parameters in size, with 37B active...",
@@ -25387,9 +25420,9 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1072,
+              "elo": 1070,
               "win_rate": 53.5,
-              "rank": 100
+              "rank": 99
             },
             {
               "arena": "models",
@@ -25401,28 +25434,28 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1177,
+              "elo": 1176,
               "win_rate": 60.9,
-              "rank": 73
+              "rank": 74
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1064,
+              "elo": 1061,
               "win_rate": 49.2,
               "rank": 107
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1081,
+              "elo": 1080,
               "win_rate": 48.9,
-              "rank": 84
+              "rank": 85
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1086,
+              "elo": 1085,
               "win_rate": 54.9,
               "rank": 106
             },
@@ -25446,7 +25479,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 50,
-            "multilingual_index": 0.86,
+            "multilingual_index": 86,
             "decision_index": null
           }
         },
@@ -26104,6 +26137,7 @@
         "id": "meta-llama/llama-guard-4-12b",
         "canonical_slug": "meta-llama/llama-guard-4-12b",
         "hugging_face_id": "meta-llama/Llama-Guard-4-12B",
+        "is_open_weight": true,
         "name": "Meta: Llama Guard 4 12B",
         "created": 1745975193,
         "description": "Llama Guard 4 is a Llama 4 Scout-derived multimodal pretrained model, fine-tuned for content safety classification. Similar to previous versions, it can be used to classify content in both LLM...",
@@ -26167,6 +26201,7 @@
         "id": "qwen/qwen3-30b-a3b",
         "canonical_slug": "qwen/qwen3-30b-a3b-04-28",
         "hugging_face_id": "Qwen/Qwen3-30B-A3B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3 30B A3B",
         "created": 1745878604,
         "description": "Qwen3, the latest generation in the Qwen large language model series, features both dense and mixture-of-experts (MoE) architectures to excel in reasoning, multilingual support, and advanced agent tasks. Its unique...",
@@ -26242,26 +26277,26 @@
               "category": "dataviz",
               "elo": 967,
               "win_rate": 39,
-              "rank": 131
+              "rank": 132
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 859,
+              "elo": 856,
               "win_rate": 33.5,
               "rank": 145
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 927,
+              "elo": 926,
               "win_rate": 42.4,
               "rank": 135
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 994,
+              "elo": 995,
               "win_rate": 37.7,
               "rank": 144
             }
@@ -26360,6 +26395,7 @@
         "id": "qwen/qwen3-14b",
         "canonical_slug": "qwen/qwen3-14b-04-28",
         "hugging_face_id": "Qwen/Qwen3-14B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3 14B",
         "created": 1745876478,
         "description": "Qwen3-14B is a dense 14.8B parameter causal language model from the Qwen3 series, designed for both complex reasoning and efficient dialogue. It supports seamless switching between a \"thinking\" mode for...",
@@ -26431,6 +26467,7 @@
         "id": "qwen/qwen3-32b",
         "canonical_slug": "qwen/qwen3-32b-04-28",
         "hugging_face_id": "Qwen/Qwen3-32B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3 32B",
         "created": 1745875945,
         "description": "Qwen3-32B is a dense 32.8B parameter causal language model from the Qwen3 series, optimized for both complex reasoning and efficient dialogue. It supports seamless switching between a \"thinking\" mode for...",
@@ -27347,6 +27384,7 @@
         "id": "meta-llama/llama-4-scout",
         "canonical_slug": "meta-llama/llama-4-scout-17b-16e-instruct",
         "hugging_face_id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+        "is_open_weight": true,
         "name": "Meta: Llama 4 Scout",
         "created": 1743881519,
         "description": "Llama 4 Scout 17B Instruct (16E) is a mixture-of-experts (MoE) language model developed by Meta, activating 17 billion parameters out of a total of 109B. It supports native multimodal input...",
@@ -27416,19 +27454,19 @@
               "category": "dataviz",
               "elo": 896,
               "win_rate": 39.3,
-              "rank": 139
+              "rank": 140
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 738,
+              "elo": 735,
               "win_rate": 27.4,
               "rank": 149
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 750,
+              "elo": 749,
               "win_rate": 25.5,
               "rank": 145
             },
@@ -27452,7 +27490,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 28,
-            "multilingual_index": 0.74,
+            "multilingual_index": 74,
             "decision_index": null
           }
         }
@@ -27665,6 +27703,7 @@
         "id": "google/gemma-3-4b-it",
         "canonical_slug": "google/gemma-3-4b-it",
         "hugging_face_id": "google/gemma-3-4b-it",
+        "is_open_weight": true,
         "name": "Google: Gemma 3 4B",
         "created": 1741905510,
         "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
@@ -27733,7 +27772,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 50,
-            "multilingual_index": 0.54,
+            "multilingual_index": 54,
             "decision_index": null
           }
         }
@@ -27748,6 +27787,7 @@
         "id": "google/gemma-3-12b-it",
         "canonical_slug": "google/gemma-3-12b-it",
         "hugging_face_id": "google/gemma-3-12b-it",
+        "is_open_weight": true,
         "name": "Google: Gemma 3 12B",
         "created": 1741902625,
         "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
@@ -27818,7 +27858,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 50,
-            "multilingual_index": 0.71,
+            "multilingual_index": 71,
             "decision_index": null
           }
         }
@@ -28076,6 +28116,7 @@
         "id": "google/gemma-3-27b-it",
         "canonical_slug": "google/gemma-3-27b-it",
         "hugging_face_id": "google/gemma-3-27b-it",
+        "is_open_weight": true,
         "name": "Google: Gemma 3 27B",
         "created": 1741756359,
         "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
@@ -28150,7 +28191,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 50,
-            "multilingual_index": 0.76,
+            "multilingual_index": 76,
             "decision_index": null
           }
         }
@@ -28820,6 +28861,7 @@
         "id": "mistralai/mistral-small-24b-instruct-2501",
         "canonical_slug": "mistralai/mistral-small-24b-instruct-2501",
         "hugging_face_id": "mistralai/Mistral-Small-24B-Instruct-2501",
+        "is_open_weight": true,
         "name": "Mistral: Mistral Small 3",
         "created": 1738255409,
         "description": "Mistral Small 3 is a 24B-parameter language model optimized for low-latency performance across common AI tasks. Released under the Apache 2.0 license, it features both pre-trained and instruction-tuned versions designed...",
@@ -29143,6 +29185,7 @@
         "id": "microsoft/phi-4",
         "canonical_slug": "microsoft/phi-4",
         "hugging_face_id": "microsoft/phi-4",
+        "is_open_weight": true,
         "name": "Microsoft: Phi 4",
         "created": 1736489872,
         "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
@@ -29283,6 +29326,7 @@
         "id": "deepseek/deepseek-chat",
         "canonical_slug": "deepseek/deepseek-chat-v3",
         "hugging_face_id": "deepseek-ai/DeepSeek-V3",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V3",
         "created": 1735241320,
         "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
@@ -29343,7 +29387,7 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1054,
+              "elo": 1052,
               "win_rate": 51.6,
               "rank": 103
             },
@@ -29357,30 +29401,30 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1086,
+              "elo": 1085,
               "win_rate": 50.2,
-              "rank": 114
+              "rank": 115
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1017,
+              "elo": 1014,
               "win_rate": 43.2,
               "rank": 123
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1017,
+              "elo": 1016,
               "win_rate": 38.8,
-              "rank": 101
+              "rank": 102
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1075,
+              "elo": 1074,
               "win_rate": 52.6,
-              "rank": 111
+              "rank": 110
             },
             {
               "arena": "models",
@@ -29655,6 +29699,7 @@
         "id": "meta-llama/llama-3.3-70b-instruct",
         "canonical_slug": "meta-llama/llama-3.3-70b-instruct",
         "hugging_face_id": "meta-llama/Llama-3.3-70B-Instruct",
+        "is_open_weight": true,
         "name": "Meta: Llama 3.3 70B Instruct",
         "created": 1733506137,
         "description": "The Meta Llama 3.3 multilingual large language model (LLM) is a pretrained and instruction tuned generative model in 70B (text in/text out). The Llama 3.3 instruction tuned text only model...",
@@ -29724,7 +29769,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 39,
-            "multilingual_index": 0.76,
+            "multilingual_index": 76,
             "decision_index": null
           }
         }
@@ -30727,6 +30772,7 @@
         "id": "qwen/qwen-2.5-72b-instruct",
         "canonical_slug": "qwen/qwen-2.5-72b-instruct",
         "hugging_face_id": "Qwen/Qwen2.5-72B-Instruct",
+        "is_open_weight": true,
         "name": "Qwen2.5 72B Instruct",
         "created": 1726704000,
         "description": "Qwen2.5 72B is the latest series of Qwen large language models. Qwen2.5 brings the following improvements upon Qwen2: - Significantly more knowledge and has greatly improved capabilities in coding and...",
@@ -31292,6 +31338,7 @@
         "id": "meta-llama/llama-3.1-8b-instruct",
         "canonical_slug": "meta-llama/llama-3.1-8b-instruct",
         "hugging_face_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+        "is_open_weight": true,
         "name": "Meta: Llama 3.1 8B Instruct",
         "created": 1721692800,
         "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
@@ -31358,7 +31405,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": null,
-            "multilingual_index": 0.35,
+            "multilingual_index": 35,
             "decision_index": null
           }
         }
@@ -31440,6 +31487,7 @@
         "id": "mistralai/mistral-nemo",
         "canonical_slug": "mistralai/mistral-nemo",
         "hugging_face_id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "is_open_weight": true,
         "name": "Mistral: Mistral Nemo",
         "created": 1721347200,
         "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
@@ -32384,6 +32432,7 @@
         "id": "openrouter/auto",
         "canonical_slug": "openrouter/auto",
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "Auto Router",
         "created": 1793885889,
         "description": "Auto is OpenRouter’s flagship model router, built for general-purpose usage. It adapts to each request, choosing cost-optimal models and adjusting reasoning effort. It balances task difficulty, benchmark results, live prices,...",
@@ -33028,6 +33077,7 @@
         "id": "moonshotai/kimi-k3",
         "canonical_slug": "moonshotai/kimi-k3-20260715",
         "hugging_face_id": "moonshotai/Kimi-K3",
+        "is_open_weight": true,
         "name": "MoonshotAI: Kimi K3",
         "created": 1784215858,
         "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
@@ -33108,57 +33158,57 @@
             {
               "arena": "agents",
               "category": "androidnative",
-              "elo": 1252,
-              "win_rate": 57,
+              "elo": 1239,
+              "win_rate": 56.9,
               "rank": 8
             },
             {
               "arena": "agents",
               "category": "blender3d",
-              "elo": 1128,
+              "elo": 1130,
               "win_rate": 40.5,
               "rank": 9
             },
             {
               "arena": "agents",
               "category": "codetovideo",
-              "elo": 1264,
-              "win_rate": 62.2,
+              "elo": 1260,
+              "win_rate": 61.3,
               "rank": 7
             },
             {
               "arena": "agents",
               "category": "fullstack",
-              "elo": 1359,
+              "elo": 1360,
               "win_rate": 61,
               "rank": 7
             },
             {
               "arena": "agents",
               "category": "godotgamedev",
-              "elo": 1195,
-              "win_rate": 48.7,
+              "elo": 1200,
+              "win_rate": 49,
               "rank": 13
             },
             {
               "arena": "agents",
               "category": "htmlslides",
-              "elo": 1157,
+              "elo": 1158,
               "win_rate": 55.6,
               "rank": 5
             },
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1250,
-              "win_rate": 56.6,
+              "elo": 1251,
+              "win_rate": 56.5,
               "rank": 10
             },
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1255,
-              "win_rate": 60.8,
+              "elo": 1257,
+              "win_rate": 61.2,
               "rank": 8
             },
             {
@@ -33171,49 +33221,49 @@
             {
               "arena": "agents",
               "category": "spreadsheet",
-              "elo": 1064,
+              "elo": 1070,
               "win_rate": 26.8,
-              "rank": 24
+              "rank": 23
             },
             {
               "arena": "agents",
               "category": "webapps",
-              "elo": 1265,
-              "win_rate": 58.1,
+              "elo": 1264,
+              "win_rate": 58,
               "rank": 13
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1351,
-              "win_rate": 63.6,
+              "elo": 1349,
+              "win_rate": 63.5,
               "rank": 13
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1372,
+              "elo": 1373,
               "win_rate": 70.8,
-              "rank": 3
+              "rank": 4
             },
             {
               "arena": "models",
               "category": "codecategories",
-              "elo": 1408,
+              "elo": 1410,
               "win_rate": 60.6,
               "rank": 8
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1347,
-              "win_rate": 63.6,
+              "elo": 1346,
+              "win_rate": 63.5,
               "rank": 4
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1343,
+              "elo": 1342,
               "win_rate": 55.7,
               "rank": 11
             },
@@ -33227,15 +33277,15 @@
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1337,
-              "win_rate": 60.8,
+              "elo": 1336,
+              "win_rate": 60.7,
               "rank": 10
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1390,
-              "win_rate": 60,
+              "elo": 1393,
+              "win_rate": 60.2,
               "rank": 4
             }
           ],
@@ -33486,6 +33536,7 @@
         "id": "openrouter/auto-beta",
         "canonical_slug": "openrouter/auto-beta",
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "Auto Router (Beta)",
         "created": 1784311165,
         "description": "The experimental version of our Auto Router where we test new improvements. Use it to get the latest and greatest version of our general purpose auto router, but expect beta...",
@@ -33529,6 +33580,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -37475,6 +37527,7 @@
         "id": "minimax/minimax-m3:batch",
         "canonical_slug": "minimax/minimax-m3-20260531",
         "hugging_face_id": "MiniMaxAI/Minimax-M3",
+        "is_open_weight": true,
         "name": "MiniMax: MiniMax M3 (batch)",
         "created": 1780245374,
         "description": "MiniMax-M3 is a multimodal foundation model from MiniMax. It supports text, image, and video inputs with text output, a 1M-token context window, and is suited for long-horizon agentic work, coding,...",
@@ -37550,126 +37603,126 @@
             {
               "arena": "agents",
               "category": "androidnative",
-              "elo": 1154,
+              "elo": 1140,
               "win_rate": 45,
               "rank": 27
             },
             {
               "arena": "agents",
               "category": "blender3d",
-              "elo": 1086,
-              "win_rate": 45,
+              "elo": 1089,
+              "win_rate": 44.9,
               "rank": 14
             },
             {
               "arena": "agents",
               "category": "codetovideo",
               "elo": 1199,
-              "win_rate": 55.1,
+              "win_rate": 54.9,
               "rank": 12
             },
             {
               "arena": "agents",
               "category": "fullstack",
               "elo": 1248,
-              "win_rate": 47.5,
-              "rank": 23
+              "win_rate": 47.4,
+              "rank": 24
             },
             {
               "arena": "agents",
               "category": "htmlslides",
-              "elo": 1087,
-              "win_rate": 47.9,
+              "elo": 1089,
+              "win_rate": 47.8,
               "rank": 13
             },
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1170,
+              "elo": 1172,
               "win_rate": 47.1,
               "rank": 30
             },
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1263,
-              "win_rate": 59.8,
-              "rank": 6
+              "elo": 1261,
+              "win_rate": 59.4,
+              "rank": 7
             },
             {
               "arena": "agents",
               "category": "python-pptxslides",
               "elo": 1165,
-              "win_rate": 47.3,
+              "win_rate": 47.4,
               "rank": 17
             },
             {
               "arena": "agents",
               "category": "spreadsheet",
-              "elo": 1185,
-              "win_rate": 39.5,
+              "elo": 1191,
+              "win_rate": 39.3,
               "rank": 17
             },
             {
               "arena": "agents",
               "category": "webapps",
-              "elo": 1179,
-              "win_rate": 48,
+              "elo": 1178,
+              "win_rate": 47.9,
               "rank": 25
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1170,
+              "elo": 1169,
               "win_rate": 49.2,
               "rank": 59
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1136,
+              "elo": 1135,
               "win_rate": 45.5,
-              "rank": 47
+              "rank": 48
             },
             {
               "arena": "models",
               "category": "codecategories",
               "elo": 1288,
-              "win_rate": 50.2,
+              "win_rate": 50.1,
               "rank": 50
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1223,
-              "win_rate": 50.5,
-              "rank": 52
+              "elo": 1222,
+              "win_rate": 50.4,
+              "rank": 53
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1179,
-              "win_rate": 44.6,
+              "elo": 1175,
+              "win_rate": 44.4,
               "rank": 62
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1198,
+              "elo": 1197,
               "win_rate": 43.5,
               "rank": 52
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1227,
+              "elo": 1226,
               "win_rate": 49.9,
-              "rank": 50
+              "rank": 51
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1296,
+              "elo": 1297,
               "win_rate": 51.4,
               "rank": 48
             }
@@ -39949,6 +40002,7 @@
         "id": "deepseek/deepseek-v4-flash-0731",
         "canonical_slug": "deepseek/deepseek-v4-flash-20260731",
         "hugging_face_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V4 Flash 0731",
         "created": 1785478908,
         "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
@@ -40013,16 +40067,16 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1171,
+              "elo": 1169,
               "win_rate": 48.6,
               "rank": 58
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1078,
+              "elo": 1077,
               "win_rate": 34,
-              "rank": 70
+              "rank": 71
             },
             {
               "arena": "models",
@@ -40034,35 +40088,35 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1166,
+              "elo": 1165,
               "win_rate": 40,
-              "rank": 77
+              "rank": 78
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1179,
+              "elo": 1176,
               "win_rate": 44.8,
               "rank": 61
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1221,
+              "elo": 1220,
               "win_rate": 44.7,
               "rank": 45
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1221,
+              "elo": 1220,
               "win_rate": 47.3,
               "rank": 54
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1278,
+              "elo": 1279,
               "win_rate": 46.8,
               "rank": 57
             }
@@ -40105,6 +40159,7 @@
         "id": "thinkingmachines/inkling-small",
         "canonical_slug": "thinkingmachines/inkling-small-20260730",
         "hugging_face_id": "thinkingmachines/Inkling-Small",
+        "is_open_weight": true,
         "name": "Thinking Machines: Inkling Small",
         "created": 1785443117,
         "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
@@ -40213,10 +40268,11 @@
         "id": "~deepseek/deepseek-v4-flash-latest",
         "canonical_slug": "~deepseek/deepseek-v4-flash-latest",
         "alias_target": {
-          "name": "DeepSeek: DeepSeek V4 Flash 0731",
-          "slug": "deepseek/deepseek-v4-flash-0731"
+          "slug": "deepseek/deepseek-v4-flash-0731",
+          "name": "DeepSeek: DeepSeek V4 Flash 0731"
         },
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "DeepSeek: DeepSeek V4 Flash Latest",
         "created": 1785606009,
         "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
@@ -40931,6 +40987,7 @@
         "id": "inclusionai/ling-3.0-flash",
         "canonical_slug": "inclusionai/ling-3.0-flash-20260723",
         "hugging_face_id": "inclusionAI/Ling-3.0-flash",
+        "is_open_weight": true,
         "name": "inclusionAI: Ling 3.0 Flash",
         "created": 1784818580,
         "description": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and production-scale agentic inference* as key priorities, enabling developers...",
@@ -43441,6 +43498,7 @@
         "id": "nvidia/nemotron-3.5-lightning",
         "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
         "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "is_open_weight": true,
         "name": "NVIDIA: Nemotron 3.5 Lightning",
         "created": 1786452751,
         "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
@@ -43531,6 +43589,7 @@
         "id": "nvidia/nemotron-3.5-lightning:free",
         "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
         "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "is_open_weight": true,
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
         "created": 1786452751,
         "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
@@ -43809,6 +43868,7 @@
         "id": "meta/muse-glimmer-30b",
         "canonical_slug": "meta/muse-glimmer-30b-20260810",
         "hugging_face_id": "meta-models/Muse-Glimmer-30B",
+        "is_open_weight": true,
         "name": "Meta: Muse Glimmer 30B",
         "created": 1786302394,
         "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
@@ -43877,51 +43937,65 @@
           "design_arena": [
             {
               "arena": "agents",
+              "category": "codetovideo",
+              "elo": 933,
+              "win_rate": 21.2,
+              "rank": 33
+            },
+            {
+              "arena": "agents",
               "category": "pdf",
               "elo": 1059,
-              "win_rate": 31.5,
+              "win_rate": 31.4,
               "rank": 48
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1034,
-              "win_rate": 23.4,
-              "rank": 115
+              "elo": 1026,
+              "win_rate": 22.6,
+              "rank": 117
             },
             {
               "arena": "models",
               "category": "codecategories",
-              "elo": 1205,
-              "win_rate": 34.3,
+              "elo": 1204,
+              "win_rate": 34.1,
               "rank": 91
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1122,
+              "elo": 1121,
               "win_rate": 33.6,
-              "rank": 101
+              "rank": 102
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1079,
-              "win_rate": 28,
-              "rank": 101
+              "elo": 1075,
+              "win_rate": 27.6,
+              "rank": 102
+            },
+            {
+              "arena": "models",
+              "category": "svg",
+              "elo": 1155,
+              "win_rate": 31.8,
+              "rank": 68
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1181,
-              "win_rate": 38.7,
-              "rank": 72
+              "elo": 1182,
+              "win_rate": 38.4,
+              "rank": 70
             },
             {
               "arena": "models",
               "category": "website",
               "elo": 1227,
-              "win_rate": 38.3,
+              "win_rate": 38.2,
               "rank": 80
             }
           ],
@@ -44190,6 +44264,7 @@
         "id": "deepseek/deepseek-v4-pro-0813",
         "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
         "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V4 Pro 0813",
         "created": 1786549364,
         "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
@@ -44901,6 +44976,7 @@
         "id": "qwen/qwen3.8-27b",
         "canonical_slug": "qwen/qwen3.8-27b-20260814",
         "hugging_face_id": "Qwen/Qwen3.8-27B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3.8 27B",
         "created": 1786722910,
         "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
@@ -44942,6 +45018,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -45261,6 +45338,7 @@
         "id": "z-ai/glm-5.3",
         "canonical_slug": "z-ai/glm-5.3-20260816",
         "hugging_face_id": "zai-org/GLM-5.3",
+        "is_open_weight": true,
         "name": "Z.ai: GLM 5.3",
         "created": 1787086655,
         "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
@@ -45300,6 +45378,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -45328,49 +45407,49 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1228,
-              "win_rate": 56.7,
+              "elo": 1219,
+              "win_rate": 54.7,
               "rank": 16
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1279,
-              "win_rate": 55.4,
-              "rank": 24
+              "elo": 1277,
+              "win_rate": 55.3,
+              "rank": 23
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1192,
+              "elo": 1190,
               "win_rate": 46.3,
-              "rank": 27
+              "rank": 29
             },
             {
               "arena": "models",
               "category": "codecategories",
-              "elo": 1336,
+              "elo": 1337,
               "win_rate": 52.1,
-              "rank": 26
+              "rank": 25
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1246,
-              "win_rate": 50.2,
+              "elo": 1245,
+              "win_rate": 50.3,
               "rank": 41
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1271,
+              "elo": 1268,
               "win_rate": 50.4,
               "rank": 25
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1292,
+              "elo": 1290,
               "win_rate": 50.6,
               "rank": 21
             },
@@ -45378,14 +45457,14 @@
               "arena": "models",
               "category": "uicomponent",
               "elo": 1278,
-              "win_rate": 53.1,
+              "win_rate": 53.2,
               "rank": 28
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1326,
-              "win_rate": 52.4,
+              "elo": 1327,
+              "win_rate": 52.3,
               "rank": 25
             },
             {
@@ -45398,7 +45477,7 @@
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1180,
+              "elo": 1182,
               "win_rate": 52.2,
               "rank": 27
             },
@@ -45454,10 +45533,11 @@
         "id": "~z-ai/glm-latest",
         "canonical_slug": "~z-ai/glm-latest",
         "alias_target": {
-          "name": "Z.ai: GLM 5.4",
-          "slug": "z-ai/glm-5.4"
+          "slug": "z-ai/glm-5.3",
+          "name": "Z.ai: GLM 5.3"
         },
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "Z.ai: GLM Latest",
         "created": 1787151053,
         "description": "This model always redirects to the latest GLM model from Z.ai.",
@@ -45497,6 +45577,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -45771,6 +45852,7 @@
         "id": "deepseek/deepseek-v4-flash-vision-exp",
         "canonical_slug": "deepseek/deepseek-v4-flash-vision-exp-20260821",
         "hugging_face_id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V4 Flash Vision Exp",
         "created": 1787311563,
         "description": "DeepSeek V4 Flash Vision Exp is an experimental vision-enabled version of [DeepSeek V4 Flash 0731](https://openrouter.ai/deepseek/deepseek-v4-flash-0731) from DeepSeek, adding image understanding while matching the base model on text capabilities including agents,...",
@@ -46598,6 +46680,7 @@
         "id": "z-ai/glm-5.3-flash",
         "canonical_slug": "z-ai/glm-5.3-flash-20260826",
         "hugging_face_id": "zai-org/GLM-5.3-Flash",
+        "is_open_weight": true,
         "name": "Z.ai: GLM 5.3 Flash",
         "created": 1787752741,
         "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
@@ -46616,9 +46699,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.00000009",
-          "completion": "0.0000003",
-          "input_cache_read": "0.000000018"
+          "prompt": "0.00000015",
+          "completion": "0.0000005",
+          "input_cache_read": "0.00000003"
         },
         "top_provider": {
           "context_length": 1048576,
@@ -46667,23 +46750,23 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1223,
-              "win_rate": 51.9,
-              "rank": 17
+              "elo": 1198,
+              "win_rate": 49.1,
+              "rank": 22
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1280,
+              "elo": 1278,
               "win_rate": 55,
-              "rank": 23
+              "rank": 22
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1263,
-              "win_rate": 54.5,
-              "rank": 12
+              "elo": 1259,
+              "win_rate": 54.1,
+              "rank": 13
             },
             {
               "arena": "models",
@@ -46695,37 +46778,37 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1252,
+              "elo": 1251,
               "win_rate": 49.8,
               "rank": 38
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1253,
+              "elo": 1250,
               "win_rate": 46.7,
               "rank": 29
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1322,
+              "elo": 1320,
               "win_rate": 54.8,
               "rank": 17
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1290,
+              "elo": 1288,
               "win_rate": 52.1,
               "rank": 24
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1305,
+              "elo": 1306,
               "win_rate": 47.3,
-              "rank": 43
+              "rank": 42
             }
           ],
           "artificial_analysis": {
@@ -46919,6 +47002,7 @@
         "id": "z-ai/glm-5.3-flash:batch",
         "canonical_slug": "z-ai/glm-5.3-flash-20260826",
         "hugging_face_id": "zai-org/GLM-5.3-Flash",
+        "is_open_weight": true,
         "name": "Z.ai: GLM 5.3 Flash (batch)",
         "created": 1787752741,
         "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
@@ -46985,23 +47069,23 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1223,
-              "win_rate": 51.9,
-              "rank": 17
+              "elo": 1198,
+              "win_rate": 49.1,
+              "rank": 22
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1280,
+              "elo": 1278,
               "win_rate": 55,
-              "rank": 23
+              "rank": 22
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1263,
-              "win_rate": 54.5,
-              "rank": 12
+              "elo": 1259,
+              "win_rate": 54.1,
+              "rank": 13
             },
             {
               "arena": "models",
@@ -47013,37 +47097,37 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1252,
+              "elo": 1251,
               "win_rate": 49.8,
               "rank": 38
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1253,
+              "elo": 1250,
               "win_rate": 46.7,
               "rank": 29
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1322,
+              "elo": 1320,
               "win_rate": 54.8,
               "rank": 17
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1290,
+              "elo": 1288,
               "win_rate": 52.1,
               "rank": 24
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1305,
+              "elo": 1306,
               "win_rate": 47.3,
-              "rank": 43
+              "rank": 42
             }
           ],
           "artificial_analysis": {
@@ -47256,6 +47340,7 @@
         "id": "meta/muse-glimmer-30b:batch",
         "canonical_slug": "meta/muse-glimmer-30b-20260810",
         "hugging_face_id": "meta-models/Muse-Glimmer-30B",
+        "is_open_weight": true,
         "name": "Meta: Muse Glimmer 30B (batch)",
         "created": 1786302394,
         "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
@@ -47321,51 +47406,65 @@
           "design_arena": [
             {
               "arena": "agents",
+              "category": "codetovideo",
+              "elo": 933,
+              "win_rate": 21.2,
+              "rank": 33
+            },
+            {
+              "arena": "agents",
               "category": "pdf",
               "elo": 1059,
-              "win_rate": 31.5,
+              "win_rate": 31.4,
               "rank": 48
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1034,
-              "win_rate": 23.4,
-              "rank": 115
+              "elo": 1026,
+              "win_rate": 22.6,
+              "rank": 117
             },
             {
               "arena": "models",
               "category": "codecategories",
-              "elo": 1205,
-              "win_rate": 34.3,
+              "elo": 1204,
+              "win_rate": 34.1,
               "rank": 91
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1122,
+              "elo": 1121,
               "win_rate": 33.6,
-              "rank": 101
+              "rank": 102
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1079,
-              "win_rate": 28,
-              "rank": 101
+              "elo": 1075,
+              "win_rate": 27.6,
+              "rank": 102
+            },
+            {
+              "arena": "models",
+              "category": "svg",
+              "elo": 1155,
+              "win_rate": 31.8,
+              "rank": 68
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1181,
-              "win_rate": 38.7,
-              "rank": 72
+              "elo": 1182,
+              "win_rate": 38.4,
+              "rank": 70
             },
             {
               "arena": "models",
               "category": "website",
               "elo": 1227,
-              "win_rate": 38.3,
+              "win_rate": 38.2,
               "rank": 80
             }
           ],
@@ -47406,6 +47505,7 @@
         "id": "deepseek/deepseek-v4-flash-0731:batch",
         "canonical_slug": "deepseek/deepseek-v4-flash-20260731",
         "hugging_face_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
         "created": 1785478908,
         "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
@@ -47467,16 +47567,16 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1171,
+              "elo": 1169,
               "win_rate": 48.6,
               "rank": 58
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1078,
+              "elo": 1077,
               "win_rate": 34,
-              "rank": 70
+              "rank": 71
             },
             {
               "arena": "models",
@@ -47488,35 +47588,35 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1166,
+              "elo": 1165,
               "win_rate": 40,
-              "rank": 77
+              "rank": 78
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1179,
+              "elo": 1176,
               "win_rate": 44.8,
               "rank": 61
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1221,
+              "elo": 1220,
               "win_rate": 44.7,
               "rank": 45
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1221,
+              "elo": 1220,
               "win_rate": 47.3,
               "rank": 54
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1278,
+              "elo": 1279,
               "win_rate": 46.8,
               "rank": 57
             }
@@ -47559,6 +47659,7 @@
         "id": "thinkingmachines/inkling-small:batch",
         "canonical_slug": "thinkingmachines/inkling-small-20260730",
         "hugging_face_id": "thinkingmachines/Inkling-Small",
+        "is_open_weight": true,
         "name": "Thinking Machines: Inkling Small (batch)",
         "created": 1785443117,
         "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
@@ -47664,6 +47765,7 @@
         "id": "moonshotai/kimi-k3:batch",
         "canonical_slug": "moonshotai/kimi-k3-20260715",
         "hugging_face_id": "moonshotai/Kimi-K3",
+        "is_open_weight": true,
         "name": "MoonshotAI: Kimi K3 (batch)",
         "created": 1784215858,
         "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
@@ -47741,57 +47843,57 @@
             {
               "arena": "agents",
               "category": "androidnative",
-              "elo": 1252,
-              "win_rate": 57,
+              "elo": 1239,
+              "win_rate": 56.9,
               "rank": 8
             },
             {
               "arena": "agents",
               "category": "blender3d",
-              "elo": 1128,
+              "elo": 1130,
               "win_rate": 40.5,
               "rank": 9
             },
             {
               "arena": "agents",
               "category": "codetovideo",
-              "elo": 1264,
-              "win_rate": 62.2,
+              "elo": 1260,
+              "win_rate": 61.3,
               "rank": 7
             },
             {
               "arena": "agents",
               "category": "fullstack",
-              "elo": 1359,
+              "elo": 1360,
               "win_rate": 61,
               "rank": 7
             },
             {
               "arena": "agents",
               "category": "godotgamedev",
-              "elo": 1195,
-              "win_rate": 48.7,
+              "elo": 1200,
+              "win_rate": 49,
               "rank": 13
             },
             {
               "arena": "agents",
               "category": "htmlslides",
-              "elo": 1157,
+              "elo": 1158,
               "win_rate": 55.6,
               "rank": 5
             },
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1250,
-              "win_rate": 56.6,
+              "elo": 1251,
+              "win_rate": 56.5,
               "rank": 10
             },
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1255,
-              "win_rate": 60.8,
+              "elo": 1257,
+              "win_rate": 61.2,
               "rank": 8
             },
             {
@@ -47804,49 +47906,49 @@
             {
               "arena": "agents",
               "category": "spreadsheet",
-              "elo": 1064,
+              "elo": 1070,
               "win_rate": 26.8,
-              "rank": 24
+              "rank": 23
             },
             {
               "arena": "agents",
               "category": "webapps",
-              "elo": 1265,
-              "win_rate": 58.1,
+              "elo": 1264,
+              "win_rate": 58,
               "rank": 13
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1351,
-              "win_rate": 63.6,
+              "elo": 1349,
+              "win_rate": 63.5,
               "rank": 13
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1372,
+              "elo": 1373,
               "win_rate": 70.8,
-              "rank": 3
+              "rank": 4
             },
             {
               "arena": "models",
               "category": "codecategories",
-              "elo": 1408,
+              "elo": 1410,
               "win_rate": 60.6,
               "rank": 8
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1347,
-              "win_rate": 63.6,
+              "elo": 1346,
+              "win_rate": 63.5,
               "rank": 4
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1343,
+              "elo": 1342,
               "win_rate": 55.7,
               "rank": 11
             },
@@ -47860,15 +47962,15 @@
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1337,
-              "win_rate": 60.8,
+              "elo": 1336,
+              "win_rate": 60.7,
               "rank": 10
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1390,
-              "win_rate": 60,
+              "elo": 1393,
+              "win_rate": 60.2,
               "rank": 4
             }
           ],
@@ -48602,6 +48704,7 @@
         "id": "openai/gpt-oss-120b:batch",
         "canonical_slug": "openai/gpt-oss-120b",
         "hugging_face_id": "openai/gpt-oss-120b",
+        "is_open_weight": true,
         "name": "OpenAI: gpt-oss-120b (batch)",
         "created": 1754414231,
         "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
@@ -48666,7 +48769,7 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 841,
+              "elo": 840,
               "win_rate": 27.5,
               "rank": 135
             },
@@ -48680,23 +48783,23 @@
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 984,
+              "elo": 983,
               "win_rate": 44,
-              "rank": 130
+              "rank": 131
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 960,
+              "elo": 957,
               "win_rate": 40.5,
               "rank": 132
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 912,
+              "elo": 911,
               "win_rate": 36,
-              "rank": 137
+              "rank": 138
             },
             {
               "arena": "models",
@@ -48718,7 +48821,7 @@
             "economics_index": 9,
             "cyber_index": null,
             "openness_index": 39,
-            "multilingual_index": 0.83,
+            "multilingual_index": 83,
             "decision_index": null
           }
         },
@@ -48742,6 +48845,7 @@
         "id": "openai/gpt-oss-20b:batch",
         "canonical_slug": "openai/gpt-oss-20b",
         "hugging_face_id": "openai/gpt-oss-20b",
+        "is_open_weight": true,
         "name": "OpenAI: gpt-oss-20b (batch)",
         "created": 1754414229,
         "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
@@ -48808,12 +48912,12 @@
               "category": "dataviz",
               "elo": 933,
               "win_rate": 39.7,
-              "rank": 135
+              "rank": 136
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 892,
+              "elo": 893,
               "win_rate": 27.9,
               "rank": 151
             }
@@ -48830,7 +48934,7 @@
             "economics_index": null,
             "cyber_index": null,
             "openness_index": 39,
-            "multilingual_index": 0.75,
+            "multilingual_index": 75,
             "decision_index": null
           }
         },
@@ -49053,7 +49157,8 @@
       },
       "zh_description": "Granite 4.2 8B is a dense reasoning model from IBM. It is suited for mathematics, code generation, multilingual dialogue, and agentic workflows that need multi-step reasoning. It supports full, low-effort,...",
       "zh_source": "hf-readme-no-zh",
-      "zh_fetched_at": "2026-12-01T09:40:26"
+      "zh_fetched_at": "2026-12-01T09:40:26",
+      "removed_at": "2026-12-03T20:48:35"
     },
     "anthropic/claude-fable-5.1": {
       "first_seen": "2026-09-01T22:55:10",
@@ -50166,10 +50271,11 @@
         "id": "~z-ai/glm-flash-latest",
         "canonical_slug": "~z-ai/glm-flash-latest",
         "alias_target": {
-          "name": "Z.ai: GLM 5.3 Flash",
-          "slug": "z-ai/glm-5.3-flash"
+          "slug": "z-ai/glm-5.3-flash",
+          "name": "Z.ai: GLM 5.3 Flash"
         },
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "Z.ai: GLM Flash Latest",
         "created": 1787817633,
         "description": "This model always redirects to the latest model in the GLM Flash family.",
@@ -50188,9 +50294,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.00000009",
-          "completion": "0.0000003",
-          "input_cache_read": "0.000000018"
+          "prompt": "0.00000015",
+          "completion": "0.0000005",
+          "input_cache_read": "0.00000003"
         },
         "top_provider": {
           "context_length": 1048576,
@@ -51460,6 +51566,7 @@
         "id": "z-ai/glm-5.3:batch",
         "canonical_slug": "z-ai/glm-5.3-20260816",
         "hugging_face_id": "zai-org/GLM-5.3",
+        "is_open_weight": true,
         "name": "Z.ai: GLM 5.3 (batch)",
         "created": 1787086655,
         "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
@@ -51499,6 +51606,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -51524,49 +51632,49 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1228,
-              "win_rate": 56.7,
+              "elo": 1219,
+              "win_rate": 54.7,
               "rank": 16
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1279,
-              "win_rate": 55.4,
-              "rank": 24
+              "elo": 1277,
+              "win_rate": 55.3,
+              "rank": 23
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1192,
+              "elo": 1190,
               "win_rate": 46.3,
-              "rank": 27
+              "rank": 29
             },
             {
               "arena": "models",
               "category": "codecategories",
-              "elo": 1336,
+              "elo": 1337,
               "win_rate": 52.1,
-              "rank": 26
+              "rank": 25
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1246,
-              "win_rate": 50.2,
+              "elo": 1245,
+              "win_rate": 50.3,
               "rank": 41
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1271,
+              "elo": 1268,
               "win_rate": 50.4,
               "rank": 25
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1292,
+              "elo": 1290,
               "win_rate": 50.6,
               "rank": 21
             },
@@ -51574,14 +51682,14 @@
               "arena": "models",
               "category": "uicomponent",
               "elo": 1278,
-              "win_rate": 53.1,
+              "win_rate": 53.2,
               "rank": 28
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1326,
-              "win_rate": 52.4,
+              "elo": 1327,
+              "win_rate": 52.3,
               "rank": 25
             },
             {
@@ -51594,7 +51702,7 @@
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1180,
+              "elo": 1182,
               "win_rate": 52.2,
               "rank": 27
             },
@@ -51725,6 +51833,7 @@
         "id": "deepseek/deepseek-v4.1-flash",
         "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
         "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V4.1 Flash",
         "created": 1789021285,
         "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
@@ -52338,6 +52447,7 @@
         "id": "inclusionai/ling-3.0-flash-vl",
         "canonical_slug": "inclusionai/ling-3.0-flash-vl-20260910",
         "hugging_face_id": "inclusionAI/Ling-3.0-flash-VL",
+        "is_open_weight": true,
         "name": "inclusionAI: Ling 3.0 Flash VL",
         "created": 1789056114,
         "description": "Ling 3.0 Flash VL builds on Ling 3.0 Flash (124B total / 5.5B active MoE from InclusionAI), further strengthening its language capabilities while adding native visual perception and advanced visual...",
@@ -52551,10 +52661,11 @@
         "id": "~deepseek/deepseek-pro-latest",
         "canonical_slug": "~deepseek/deepseek-pro-latest",
         "alias_target": {
-          "name": "DeepSeek: DeepSeek V4 Pro 0813",
-          "slug": "deepseek/deepseek-v4-pro-0813"
+          "slug": "deepseek/deepseek-v4-pro-0813",
+          "name": "DeepSeek: DeepSeek V4 Pro 0813"
         },
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "DeepSeek: DeepSeek Pro Latest",
         "created": 1789399174,
         "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
@@ -52638,10 +52749,11 @@
         "id": "~deepseek/deepseek-flash-latest",
         "canonical_slug": "~deepseek/deepseek-flash-latest",
         "alias_target": {
-          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-          "slug": "deepseek/deepseek-v4.1-flash-1017"
+          "slug": "deepseek/deepseek-v4.1-flash-1017",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017"
         },
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "DeepSeek: DeepSeek Flash Latest",
         "created": 1789399150,
         "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
@@ -52682,6 +52794,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -53274,6 +53387,7 @@
         "id": "xiaomi/mimo-v2.6-flash",
         "canonical_slug": "xiaomi/mimo-v2.6-flash-20260921",
         "hugging_face_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+        "is_open_weight": true,
         "name": "Xiaomi: MiMo-V2.6-Flash",
         "created": 1790021264,
         "description": "MiMo-V2.6-Flash is an open-source foundation model developed by Xiaomi. Built on a Mixture-of-Experts architecture with 309B total parameters and 15B activated per token, it employs a hybrid attention mechanism for...",
@@ -53315,6 +53429,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -53371,6 +53486,7 @@
         "id": "xiaomi/mimo-v2.6-pro",
         "canonical_slug": "xiaomi/mimo-v2.6-pro-20260921",
         "hugging_face_id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+        "is_open_weight": true,
         "name": "Xiaomi: MiMo-V2.6-Pro",
         "created": 1790021259,
         "description": "MiMo-V2.6-Pro is the flagship foundation model developed by Xiaomi. Built at a scale of over 1T parameters, it is designed to push the ceiling of capability for the most demanding...",
@@ -53441,14 +53557,14 @@
             {
               "arena": "agents",
               "category": "webapps",
-              "elo": 1258,
+              "elo": 1257,
               "win_rate": 58.2,
               "rank": 14
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1304,
+              "elo": 1302,
               "win_rate": 57.3,
               "rank": 20
             },
@@ -53469,21 +53585,21 @@
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1295,
+              "elo": 1292,
               "win_rate": 53.4,
               "rank": 19
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1333,
-              "win_rate": 53.2,
+              "elo": 1332,
+              "win_rate": 53.1,
               "rank": 14
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1328,
+              "elo": 1327,
               "win_rate": 58.2,
               "rank": 12
             },
@@ -54893,6 +55009,7 @@
         "id": "deepseek/deepseek-v4.1-flash:batch",
         "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
         "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
         "created": 1789021285,
         "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
@@ -55681,6 +55798,7 @@
         "id": "typesafe/jev-router",
         "canonical_slug": "typesafe/jev-router",
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "TypeSafe: Jev Router",
         "created": 1790363560,
         "description": "Jev Router picks the best model and reasoning effort for each request, balancing quality, speed, and cost. It runs on [Jev](https://openrouter.ai/~typesafe/jev-latest), TypeSafe's first System One model, and adapts as your...",
@@ -55723,6 +55841,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -56824,6 +56943,7 @@
         "id": "nvidia/switchyard",
         "canonical_slug": "nvidia/switchyard",
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "NVIDIA: Switchyard",
         "created": 1790025947,
         "description": "Switchyard is an open-source model routing system that switches between multiple models to optimize the cost of requests. By default it will use OpenRouter market data to select the most...",
@@ -58503,6 +58623,7 @@
         "id": "nvidia/nemotron-3.5-super-vl",
         "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
         "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+        "is_open_weight": true,
         "name": "NVIDIA: Nemotron 3.5 Super VL",
         "created": 1792076662,
         "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
@@ -58568,65 +58689,65 @@
             {
               "arena": "agents",
               "category": "codetovideo",
-              "elo": 873,
-              "win_rate": 18.6,
-              "rank": 31
+              "elo": 903,
+              "win_rate": 20.6,
+              "rank": 34
             },
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1073,
-              "win_rate": 33.6,
+              "elo": 1083,
+              "win_rate": 34.8,
               "rank": 46
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1076,
-              "win_rate": 26.7,
-              "rank": 99
+              "elo": 1067,
+              "win_rate": 25.8,
+              "rank": 100
             },
             {
               "arena": "models",
               "category": "codecategories",
               "elo": 1187,
-              "win_rate": 31.5,
+              "win_rate": 31.4,
               "rank": 95
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1096,
-              "win_rate": 27.8,
+              "elo": 1103,
+              "win_rate": 28.6,
               "rank": 109
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1062,
+              "elo": 1060,
               "win_rate": 26.4,
-              "rank": 110
+              "rank": 108
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1117,
-              "win_rate": 26.2,
-              "rank": 78
+              "elo": 1116,
+              "win_rate": 26.1,
+              "rank": 79
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1142,
-              "win_rate": 32.6,
-              "rank": 88
+              "elo": 1138,
+              "win_rate": 32.3,
+              "rank": 87
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1203,
+              "elo": 1204,
               "win_rate": 34.3,
-              "rank": 95
+              "rank": 94
             }
           ],
           "artificial_analysis": {
@@ -58659,6 +58780,7 @@
         "id": "nvidia/nemotron-3.5-super-vl:free",
         "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
         "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+        "is_open_weight": true,
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
         "created": 1792076662,
         "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
@@ -58716,65 +58838,65 @@
             {
               "arena": "agents",
               "category": "codetovideo",
-              "elo": 873,
-              "win_rate": 18.6,
-              "rank": 31
+              "elo": 903,
+              "win_rate": 20.6,
+              "rank": 34
             },
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1073,
-              "win_rate": 33.6,
+              "elo": 1083,
+              "win_rate": 34.8,
               "rank": 46
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1076,
-              "win_rate": 26.7,
-              "rank": 99
+              "elo": 1067,
+              "win_rate": 25.8,
+              "rank": 100
             },
             {
               "arena": "models",
               "category": "codecategories",
               "elo": 1187,
-              "win_rate": 31.5,
+              "win_rate": 31.4,
               "rank": 95
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1096,
-              "win_rate": 27.8,
+              "elo": 1103,
+              "win_rate": 28.6,
               "rank": 109
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1062,
+              "elo": 1060,
               "win_rate": 26.4,
-              "rank": 110
+              "rank": 108
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1117,
-              "win_rate": 26.2,
-              "rank": 78
+              "elo": 1116,
+              "win_rate": 26.1,
+              "rank": 79
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1142,
-              "win_rate": 32.6,
-              "rank": 88
+              "elo": 1138,
+              "win_rate": 32.3,
+              "rank": 87
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1203,
+              "elo": 1204,
               "win_rate": 34.3,
-              "rank": 95
+              "rank": 94
             }
           ],
           "artificial_analysis": {
@@ -58980,6 +59102,7 @@
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
         "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "is_open_weight": true,
         "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
         "created": 1792225624,
         "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
@@ -59020,6 +59143,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -59045,29 +59169,29 @@
             {
               "arena": "agents",
               "category": "spreadsheet",
-              "elo": 1271,
+              "elo": 1277,
               "win_rate": 47.8,
-              "rank": 9
+              "rank": 8
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1333,
+              "elo": 1332,
               "win_rate": 48.4,
               "rank": 16
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1215,
+              "elo": 1213,
               "win_rate": 47,
-              "rank": 25
+              "rank": 26
             },
             {
               "arena": "models",
               "category": "codecategories",
               "elo": 1343,
-              "win_rate": 48.9,
+              "win_rate": 48.8,
               "rank": 22
             },
             {
@@ -59080,29 +59204,29 @@
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1244,
+              "elo": 1242,
               "win_rate": 44.2,
-              "rank": 34
+              "rank": 33
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1291,
-              "win_rate": 50.5,
+              "elo": 1289,
+              "win_rate": 50.3,
               "rank": 22
             },
             {
               "arena": "models",
               "category": "uicomponent",
               "elo": 1270,
-              "win_rate": 48.3,
+              "win_rate": 48.4,
               "rank": 32
             },
             {
               "arena": "models",
               "category": "website",
               "elo": 1341,
-              "win_rate": 51.6,
+              "win_rate": 51.5,
               "rank": 20
             }
           ],
@@ -59737,6 +59861,7 @@
         "id": "moonshotai/kimi-k3.1-pro",
         "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
         "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
+        "is_open_weight": true,
         "name": "MoonshotAI: Kimi K3.1 Pro",
         "created": 1792778188,
         "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
@@ -59805,37 +59930,37 @@
             {
               "arena": "agents",
               "category": "androidnative",
-              "elo": 1162,
-              "win_rate": 44.9,
-              "rank": 26
+              "elo": 1149,
+              "win_rate": 44.8,
+              "rank": 25
             },
             {
               "arena": "agents",
               "category": "codetovideo",
-              "elo": 1225,
-              "win_rate": 58.6,
+              "elo": 1224,
+              "win_rate": 58.4,
               "rank": 11
             },
             {
               "arena": "agents",
               "category": "fullstack",
-              "elo": 1392,
+              "elo": 1391,
               "win_rate": 61.5,
               "rank": 4
             },
             {
               "arena": "agents",
               "category": "mobileapps",
-              "elo": 1264,
+              "elo": 1267,
               "win_rate": 59.6,
               "rank": 6
             },
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1235,
-              "win_rate": 56.6,
-              "rank": 15
+              "elo": 1240,
+              "win_rate": 56.9,
+              "rank": 14
             },
             {
               "arena": "agents",
@@ -59847,71 +59972,71 @@
             {
               "arena": "agents",
               "category": "spreadsheet",
-              "elo": 1323,
+              "elo": 1328,
               "win_rate": 62.4,
               "rank": 4
             },
             {
               "arena": "agents",
               "category": "webapps",
-              "elo": 1292,
-              "win_rate": 60.2,
+              "elo": 1291,
+              "win_rate": 60.1,
               "rank": 5
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1420,
-              "win_rate": 68,
+              "elo": 1413,
+              "win_rate": 67.1,
               "rank": 7
             },
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1287,
+              "elo": 1290,
               "win_rate": 57,
-              "rank": 10
+              "rank": 11
             },
             {
               "arena": "models",
               "category": "codecategories",
               "elo": 1403,
-              "win_rate": 59.6,
+              "win_rate": 59.5,
               "rank": 10
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1303,
-              "win_rate": 56.8,
+              "elo": 1301,
+              "win_rate": 56.6,
               "rank": 16
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1379,
-              "win_rate": 61.9,
+              "elo": 1376,
+              "win_rate": 61.8,
               "rank": 8
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1369,
-              "win_rate": 60.6,
+              "elo": 1367,
+              "win_rate": 60.5,
               "rank": 5
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1361,
-              "win_rate": 62.5,
+              "elo": 1356,
+              "win_rate": 61.9,
               "rank": 5
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1368,
-              "win_rate": 57.4,
+              "elo": 1370,
+              "win_rate": 57.5,
               "rank": 10
             }
           ],
@@ -60469,6 +60594,7 @@
         "id": "openrouter/auto-code",
         "canonical_slug": "openrouter/auto-code",
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "Auto Code",
         "created": 1793884321,
         "description": "Auto Code is OpenRouter’s router built specifically for coding agents and harnesses. It uses the same routing engine as the [Auto Router](https://openrouter.ai/openrouter/auto), with every request treated as part of an...",
@@ -60512,6 +60638,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -60543,6 +60670,7 @@
         "id": "qwen/qwen3.8-27b:batch",
         "canonical_slug": "qwen/qwen3.8-27b-20260814",
         "hugging_face_id": "Qwen/Qwen3.8-27B",
+        "is_open_weight": true,
         "name": "Qwen: Qwen3.8 27B (batch)",
         "created": 1786722910,
         "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
@@ -60584,6 +60712,7 @@
           "response_format",
           "seed",
           "stop",
+          "strict_tool_schemas",
           "structured_outputs",
           "temperature",
           "tool_choice",
@@ -60645,6 +60774,7 @@
         "id": "thinkingmachines/inkling-2-small",
         "canonical_slug": "thinkingmachines/inkling-2-small-20261107",
         "hugging_face_id": "thinkingmachines/Inkling-2-Small",
+        "is_open_weight": true,
         "name": "Thinking Machines: Inkling 2 Small",
         "created": 1794261847,
         "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
@@ -60753,6 +60883,7 @@
         "id": "radixark/daisyrose-27b",
         "canonical_slug": "radixark/daisyrose-27b-20261120",
         "hugging_face_id": "RadixArk/DaisyRose-27B",
+        "is_open_weight": true,
         "name": "RadixArk: DaisyRose 27B",
         "created": 1795222188,
         "description": "DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, trained from [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b) using reinforcement learning only on long-horizon agent tasks, with no supervised fine-tuning or distillation. It is...",
@@ -60839,6 +60970,7 @@
         "id": "tencent/hy4",
         "canonical_slug": "tencent/hy4-20261104",
         "hugging_face_id": "tencent/Hy4",
+        "is_open_weight": true,
         "name": "Tencent: Hy4",
         "created": 1793766031,
         "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
@@ -60904,44 +61036,44 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1196,
-              "win_rate": 48.1,
-              "rank": 23
+              "elo": 1187,
+              "win_rate": 47.1,
+              "rank": 26
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1249,
+              "elo": 1250,
               "win_rate": 47.2,
-              "rank": 29
+              "rank": 28
             },
             {
               "arena": "models",
               "category": "codecategories",
-              "elo": 1311,
-              "win_rate": 47.3,
-              "rank": 42
+              "elo": 1312,
+              "win_rate": 47.4,
+              "rank": 41
             },
             {
               "arena": "models",
               "category": "dataviz",
-              "elo": 1227,
-              "win_rate": 46.4,
-              "rank": 50
+              "elo": 1222,
+              "win_rate": 46.1,
+              "rank": 52
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1248,
-              "win_rate": 47.3,
-              "rank": 32
+              "elo": 1246,
+              "win_rate": 47.4,
+              "rank": 31
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1205,
-              "win_rate": 39.8,
-              "rank": 62
+              "elo": 1211,
+              "win_rate": 40.3,
+              "rank": 60
             },
             {
               "arena": "models",
@@ -60988,6 +61120,7 @@
         "id": "tencent/hy4-flash",
         "canonical_slug": "tencent/hy4-flash-20261116",
         "hugging_face_id": "tencent/Hy4-flash",
+        "is_open_weight": true,
         "name": "Tencent: Hy4 flash",
         "created": 1794838706,
         "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent...",
@@ -61052,39 +61185,54 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1198,
-              "win_rate": 42.2,
-              "rank": 50
-            },
-            {
-              "arena": "models",
-              "category": "codecategories",
-              "elo": 1278,
-              "win_rate": 43.5,
-              "rank": 56
-            },
-            {
-              "arena": "models",
-              "category": "gamedev",
-              "elo": 1198,
-              "win_rate": 41.8,
-              "rank": 53
-            },
-            {
-              "arena": "models",
-              "category": "uicomponent",
-              "elo": 1237,
-              "win_rate": 45.3,
+              "elo": 1199,
+              "win_rate": 41.9,
               "rank": 49
             },
             {
               "arena": "models",
+              "category": "codecategories",
+              "elo": 1275,
+              "win_rate": 42.8,
+              "rank": 59
+            },
+            {
+              "arena": "models",
+              "category": "gamedev",
+              "elo": 1189,
+              "win_rate": 40.5,
+              "rank": 56
+            },
+            {
+              "arena": "models",
+              "category": "uicomponent",
+              "elo": 1227,
+              "win_rate": 44.2,
+              "rank": 50
+            },
+            {
+              "arena": "models",
               "category": "website",
-              "elo": 1272,
-              "win_rate": 43.9,
-              "rank": 60
+              "elo": 1270,
+              "win_rate": 43.4,
+              "rank": 61
             }
-          ]
+          ],
+          "artificial_analysis": {
+            "intelligence_index": 24,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 30,
+            "strategy_and_ops_index": 42,
+            "legal_index": 25,
+            "healthcare_and_medical_index": null,
+            "engineering_index": 30,
+            "economics_index": 29,
+            "cyber_index": null,
+            "openness_index": null,
+            "multilingual_index": null,
+            "decision_index": null
+          }
         },
         "reasoning": {
           "mandatory": false,
@@ -61101,6 +61249,7 @@
         "id": "thinkingmachines/inkling-2-mini",
         "canonical_slug": "thinkingmachines/inkling-2-mini-20261120",
         "hugging_face_id": "thinkingmachines/Inkling-2-Mini",
+        "is_open_weight": true,
         "name": "Thinking Machines: Inkling 2 Mini",
         "created": 1795227585,
         "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
@@ -61143,6 +61292,8 @@
           "stop",
           "structured_outputs",
           "temperature",
+          "tool_choice",
+          "tools",
           "top_k",
           "top_p"
         ],
@@ -61201,6 +61352,7 @@
         "id": "inclusionai/lingsante-3.1-air-vl",
         "canonical_slug": "inclusionai/lingsante-3.1-air-vl-20261126",
         "hugging_face_id": "inclusionAI/LingSante-3.1-air-VL",
+        "is_open_weight": true,
         "name": "inclusionAI: LingSante 3.1 Air VL",
         "created": 1795705284,
         "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
@@ -61275,10 +61427,11 @@
         "id": "~moonshotai/kimi-pro-latest",
         "canonical_slug": "~moonshotai/kimi-pro-latest",
         "alias_target": {
-          "name": "MoonshotAI: Kimi K3.1 Pro",
-          "slug": "moonshotai/kimi-k3.1-pro"
+          "slug": "moonshotai/kimi-k3.1-pro",
+          "name": "MoonshotAI: Kimi K3.1 Pro"
         },
         "hugging_face_id": null,
+        "is_open_weight": false,
         "name": "MoonshotAI: Kimi Pro Latest",
         "created": 1796047803,
         "description": "This model always redirects to the latest model in the Kimi Pro family.",
@@ -61359,5 +61512,5 @@
       "zh_fetched_at": "2026-12-01T09:40:26"
     }
   },
-  "last_check": "2026-12-02T16:31:26"
+  "last_check": "2026-12-03T20:48:35"
 }
