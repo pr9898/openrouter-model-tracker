@@ -49153,7 +49153,7 @@
       },
       "zh_description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "zh_source": "hf-readme-no-zh",
-      "zh_fetched_at": "2026-11-26T03:19:01"
+      "zh_fetched_at": "2026-12-26T04:07:43"
     },
     "inclusionai/ling-3.0-flash-fin:free": {
       "first_seen": "2026-08-28T05:02:27",
@@ -58860,7 +58860,7 @@
       },
       "zh_description": "Jev Router picks the best model and reasoning effort for each request, balancing quality, speed, and cost. It runs on [Jev](https://openrouter.ai/~typesafe/jev-latest), TypeSafe's first System One model, and adapts as your...",
       "zh_source": "openrouter-description",
-      "zh_fetched_at": "2026-11-26T03:19:01"
+      "zh_fetched_at": "2026-12-26T04:07:44"
     },
     "perceptron/perceptron-mk1.5": {
       "first_seen": "2026-09-25T23:44:07",
@@ -62908,9 +62908,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000045",
-          "completion": "0.00000025",
-          "input_cache_read": "0.0000000025"
+          "prompt": "0.00000004",
+          "completion": "0.0000003",
+          "input_cache_read": "0.0000000111"
         },
         "top_provider": {
           "context_length": 1048576,
@@ -63617,9 +63617,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000075",
-          "completion": "0.0000003",
-          "input_cache_read": "0.0000000075",
+          "prompt": "0.00000015",
+          "completion": "0.0000006",
+          "input_cache_read": "0.000000015",
           "overrides": [
             {
               "utc_start": 1500,
@@ -74736,8 +74736,8 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000027",
-          "completion": "0.000000163",
+          "prompt": "0.000000026",
+          "completion": "0.000000151",
           "input_cache_read": "0.000000001"
         },
         "top_provider": {
@@ -79069,5 +79069,5 @@
       "zh_fetched_at": "2026-12-26T00:46:39"
     }
   },
-  "last_check": "2026-12-26T00:46:39"
+  "last_check": "2026-12-26T04:07:43"
 }
