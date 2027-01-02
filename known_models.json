@@ -9600,9 +9600,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000079",
-          "completion": "0.000000132",
-          "input_cache_read": "0.000000039"
+          "prompt": "0.000000059",
+          "completion": "0.000000098",
+          "input_cache_read": "0.000000029"
         },
         "top_provider": {
           "context_length": 262144,
@@ -81256,5 +81256,5 @@
       "zh_fetched_at": "2027-01-02T01:46:41"
     }
   },
-  "last_check": "2027-01-02T01:46:41"
+  "last_check": "2027-01-02T04:27:38"
 }
